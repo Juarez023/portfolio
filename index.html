@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <meta name="description" content="Simple responsive portfolio" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">
+          <img class="brand-avatar" src="formal.jpg" alt="Your avatar" />
+          <span>Dominique Juarez</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#projects">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero hero-gradient">
+        <div class="container hero-content">
+          <h1>Hi, I'm <span class="accent">Dominique Juarez</span>.</h1>
+          <p class="subtitle">BSIT student and front-end developer and  critical thinker with good communication skills.</p>
+          <a class="btn primary cta" href="#contact">Hire Me</a>
+        </div>
+      </section>
+
+      <section id="about" class="section light">
+        <div class="container">
+          <div class="card card--light about-card">
+            <div class="about-media">
+              <img src="formal.jpg" alt="Dominique Juarez" onclick="openProfileModal()" />
+            </div>
+            <div class="about-body">
+              <h2 class="section-title on-light">About Me</h2>
+              <p class="on-light">
+                Hello! I'm Dominique Juarez, I'm a developer focused on building performant, responsive, and accessible interfaces. I enjoy
+                turning ideas into real products using modern web technologies.
+              </p>
+              <h2>Skills</h2>
+              <ul class="pill-list on-light" aria-label="Skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>Accessibility</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section light">
+        <div class="container">
+          <h2 class="section-title on-light" style="margin:0 0 48px; text-align: center;">My Project</h2>
+          <div class="projects-grid">
+            <div class="project-card" onclick="openProjectModal()">
+              <div class="project-image-container">
+                <img src="clinic-screenshot.png" alt="LSPU Clinic System Interface" class="project-image">
+                <div class="project-overlay">
+                  <div class="project-overlay-content">
+                    <h3>LSPU Clinic System</h3>
+                    <p>University clinic management portal</p>
+                    <button class="view-btn">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                      </svg>
+                      View Project
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">LSPU Clinic System</h3>
+                <p class="project-description">I was a part of the development team for the LSPU Clinic System and my role was to design or suggest any ideas for user interface. Built with PHP and MySQL.</p>
+                <div class="project-tech">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Modal -->
+      <div id="projectModal" class="modal">
+        <span class="close" onclick="closeProjectModal()">&times;</span>
+        <img class="modal-content" id="projectImage" src="clinic-screenshot.png" alt="LSPU Clinic System - Full Size">
+        <div id="projectCaption">
+          <h3>LSPU Clinic System</h3>
+          <p>University clinic management portal with modern UI design</p>
+        </div>
+      </div>
+
+      <!-- Modal for profile image -->
+      <div id="profileModal" class="modal">
+        <span class="close" onclick="closeProfileModal()">&times;</span>
+        <img class="modal-content" id="profileImage" src="formal.jpg" alt="Dominique Juarez - Full Size">
+      </div>
+
+      <section id="contact" class="section light">
+        <div class="container">
+          <div class="card contact-card">
+            <h2 class="section-title" style="margin:0 0 8px;">Contact Me</h2>
+            <ul class="contact-icons">
+              <li>
+                <a href="https://www.facebook.com/NixNixsx/" aria-label="Facebook" title="Facebook">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M22 12.06C22 6.49 17.52 2 12 2S2 6.49 2 12.06c0 5.03 3.66 9.2 8.44 9.94v-7.03H7.9v-2.91h2.54V9.41c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.91h-2.33V22c4.78-.74 8.44-4.91 8.44-9.94Z"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Juarez023/portfolio" aria-label="GitHub" title="GitHub">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.12-1.49-1.12-1.49-.92-.64.07-.63.07-.63 1.02.07 1.56 1.06 1.56 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.74-.1-.26-.45-1.31.1-2.73 0 0 .85-.28 2.78 1.04a9.3 9.3 0 0 1 5.06 0c1.93-1.32 2.78-1.04 2.78-1.04.55 1.42.2 2.47.1 2.73.64.71 1.03 1.62 1.03 2.74 0 3.95-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.8 0 .27.18.6.69.49A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" clip-rule="evenodd"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/dominiquejuarez23/" aria-label="Instagram" title="Instagram">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6ZM17.8 6a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <p class="muted">Email: dominiquejuarez0523@gmail.com</p>
+            <p class="muted">Phone: 09182358139</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span>All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      // Project modal functions
+      function openProjectModal() {
+        document.getElementById('projectModal').style.display = 'block';
+      }
+      
+      function closeProjectModal() {
+        document.getElementById('projectModal').style.display = 'none';
+      }
+      
+      // Close project modal when clicking outside
+      document.getElementById('projectModal').onclick = function(event) {
+        if (event.target === document.getElementById('projectModal')) {
+          closeProjectModal();
+        }
+      }
+      
+      // Profile modal functions
+      function openProfileModal() {
+        document.getElementById('profileModal').style.display = 'block';
+      }
+      
+      function closeProfileModal() {
+        document.getElementById('profileModal').style.display = 'none';
+      }
+      
+      // Close profile modal when clicking outside
+      document.getElementById('profileModal').onclick = function(event) {
+        if (event.target === document.getElementById('profileModal')) {
+          closeProfileModal();
+        }
+      }
+      
+      // Close modals with Escape key
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+          closeProjectModal();
+          closeProfileModal();
+        }
+      });
+    </script>
+  </body>
+  </html>
+
+
